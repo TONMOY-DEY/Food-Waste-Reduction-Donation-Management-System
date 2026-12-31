@@ -162,13 +162,13 @@ Additional features, improvements, and updates will be introduced throughout the
 
 ## 👨‍💻 Project Team
 
-This project was initiated based on an idea by **Tonmoy Dey**, who also served as the Team Leader and led the project development.
+This project was initiated based on an idea by **Tonmoy Kumar Dey**, who also served as the Team Leader and led the project development.
 
 ### Team Members
 
 | Name | Role |
 |---|---|
-| **Tonmoy Dey** | Team Leader & Project Initiator |
+| **Tonmoy  Kumar Dey** | Team Leader & Project Initiator |
 | Syed Mehtab Rahman | Team Member |
 | Ayasa Akter Mim | Team Member |
 | Raiyan | Team Member |
